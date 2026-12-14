@@ -1,0 +1,7 @@
+# https://tyxiumud.github.io/robots.txt
+# 全站允许抓取；只做指路，不做限制（Disallow 写错会直接把站点从索引里摘掉）
+
+User-agent: *
+Allow: /
+
+Sitemap: https://tyxiumud.github.io/sitemap.xml

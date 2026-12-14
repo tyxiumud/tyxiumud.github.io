@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GuoDong の Blog</title>
+  <icon>https://tyxiumud.github.io/icon.png</icon>
+  
+  <link href="https://tyxiumud.github.io/atom.xml" rel="self"/>
+  
+  <link href="https://tyxiumud.github.io/"/>
+  <updated>2026-12-14T14:24:13.000Z</updated>
+  <id>https://tyxiumud.github.io/</id>
+  
+  <author>
+    <name>Jelly</name>
+    
+  </author>
+  
+  <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>数字 IC 设计中，FIFO 的深度到底该如何计算？</title>
+    <link href="https://tyxiumud.github.io/posts/c2c411044dc6/"/>
+    <id>https://tyxiumud.github.io/posts/c2c411044dc6/</id>
+    <published>2026-12-14T14:24:13.000Z</published>
+    <updated>2026-12-14T14:24:13.000Z</updated>
+    
+    
+    <summary type="html">FIFO 深度怎么定？本文沿着反压链路上收不住的数据和读端等待新数据的存货两条线，逐拍算清深度 16 的来历，并解释异步 FIFO 里把撤销门限从 3 提到 7 如何省掉 4 拍空等。</summary>
+    
+    
+    
+    <category term="数字IC设计" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/"/>
+    
+    
+    <category term="芯原野" scheme="https://tyxiumud.github.io/tags/%E8%8A%AF%E5%8E%9F%E9%87%8E/"/>
+    
+    <category term="数字芯片设计" scheme="https://tyxiumud.github.io/tags/%E6%95%B0%E5%AD%97%E8%8A%AF%E7%89%87%E8%AE%BE%E8%AE%A1/"/>
+    
+    <category term="FIFO深度计算" scheme="https://tyxiumud.github.io/tags/FIFO%E6%B7%B1%E5%BA%A6%E8%AE%A1%E7%AE%97/"/>
+    
+    <category term="CDC" scheme="https://tyxiumud.github.io/tags/CDC/"/>
+    
+    <category term="AI整理" scheme="https://tyxiumud.github.io/tags/AI%E6%95%B4%E7%90%86/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GVIM学习笔记</title>
+    <link href="https://tyxiumud.github.io/posts/59c32301a699/"/>
+    <id>https://tyxiumud.github.io/posts/59c32301a699/</id>
+    <published>2022-08-28T16:11:01.000Z</published>
+    <updated>2022-08-28T16:11:01.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;Vim 是 UNIX 文本编辑器 Vi 的加强版本,加入了更多特性来帮助编辑源代码。Vim 的部分增强功能包括文件比较（vimdiff），语法高亮，全面的帮助系统，本地脚本（Vimscript），和便于选择的可视化模式。 &lt;strong&gt;Vim</summary>
+        
+      
+    
+    
+    
+    <category term="文本编辑器" scheme="https://tyxiumud.github.io/categories/%E6%96%87%E6%9C%AC%E7%BC%96%E8%BE%91%E5%99%A8/"/>
+    
+    
+    <category term="GVIM" scheme="https://tyxiumud.github.io/tags/GVIM/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>mathtype7.x破解与基本使用</title>
+    <link href="https://tyxiumud.github.io/posts/3d6907a6ce7c/"/>
+    <id>https://tyxiumud.github.io/posts/3d6907a6ce7c/</id>
+    <published>2022-06-10T03:47:40.000Z</published>
+    <updated>2022-06-10T03:47:40.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;MathType与Office公式编辑器区别&quot;&gt;&lt;a href=&quot;#MathType与Office公式编辑器区别&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="软件破解" scheme="https://tyxiumud.github.io/categories/%E8%BD%AF%E4%BB%B6%E7%A0%B4%E8%A7%A3/"/>
+    
+    
+    <category term="MathType" scheme="https://tyxiumud.github.io/tags/MathType/"/>
+    
+    <category term="软件破解" scheme="https://tyxiumud.github.io/tags/%E8%BD%AF%E4%BB%B6%E7%A0%B4%E8%A7%A3/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>dc_labs--lab1的学习与总结</title>
+    <link href="https://tyxiumud.github.io/posts/152222de7076/"/>
+    <id>https://tyxiumud.github.io/posts/152222de7076/</id>
+    <published>2022-06-05T10:27:01.000Z</published>
+    <updated>2022-06-05T10:27:01.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;本节为dc_labs系列的第一篇，主要根据自己对于lab的理解，简述实验的过程，同时对于笔者自己觉得需要进一步理解的进行总结学习。本节重点在于理解启动文件与DC的综合流程。建议与对应博文(&lt;a</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="dc_labs" scheme="https://tyxiumud.github.io/categories/DC/dc-labs/"/>
+    
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/tags/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    <category term="dc_labs" scheme="https://tyxiumud.github.io/tags/dc-labs/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Win11安装ise14.7（最终解决方案）——Ubuntu18.04安装ISE与modelsim</title>
+    <link href="https://tyxiumud.github.io/posts/cd9705ae4bd1/"/>
+    <id>https://tyxiumud.github.io/posts/cd9705ae4bd1/</id>
+    <published>2022-06-02T14:50:17.000Z</published>
+    <updated>2022-06-02T14:50:17.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;原文标题：How to install Xilinx ISE Design Suite 14.7 on Ubuntu 18.04 (with</summary>
+        
+      
+    
+    
+    
+    <category term="数字IC设计" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/"/>
+    
+    <category term="EDA环境搭建" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/EDA%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="数字IC环境配置" scheme="https://tyxiumud.github.io/tags/%E6%95%B0%E5%AD%97IC%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/"/>
+    
+    <category term="ISE14.7" scheme="https://tyxiumud.github.io/tags/ISE14-7/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>DC系列博客写作背景——闲聊篇</title>
+    <link href="https://tyxiumud.github.io/posts/33c374544746/"/>
+    <id>https://tyxiumud.github.io/posts/33c374544746/</id>
+    <published>2022-05-21T16:44:06.000Z</published>
+    <updated>2022-05-21T16:44:06.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;有一个概括性的大纲，对于初学者的接收信息有一个类似于能力地图一样的东西，可以点亮一个个知识点，同时可以知道自己是在学习什么以及那些还没有学习。同时应该去学那些。&lt;br&gt;很多资料都是DC_SG(Student</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/tags/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    <category term="观点" scheme="https://tyxiumud.github.io/tags/%E8%A7%82%E7%82%B9/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>DC学习笔记正式篇之零——综述与基本流程介绍</title>
+    <link href="https://tyxiumud.github.io/posts/80912d01b675/"/>
+    <id>https://tyxiumud.github.io/posts/80912d01b675/</id>
+    <published>2022-05-21T08:19:35.000Z</published>
+    <updated>2022-05-21T08:19:35.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;前面介绍了STA部分，综合库的内容结束了基础部分，接下来是DC的使用篇。该部分首先会介绍DC的流程，然后对时序部分进行介绍，接下来是环境属性与较为复杂的时序约束的介绍。期间会有与之对应的dc_labs来帮助进行理解。dc_labs将会同步更新在对应</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/categories/DC/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/tags/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>个人博客搭建——环境部署最终解决方案</title>
+    <link href="https://tyxiumud.github.io/posts/f4fcb8b173dc/"/>
+    <id>https://tyxiumud.github.io/posts/f4fcb8b173dc/</id>
+    <published>2022-05-18T03:09:22.000Z</published>
+    <updated>2022-05-18T03:09:22.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;个人博客的搭建首先需要知道自己为什么需要搭建，才能选择一个合适的平台。笔者本身并不是做软件前端设计，基本上是没有基础的，搭建博客的目的就是为了给自己一个小小的慰藉，有一个自己的小平台，可以记录自己的留下来的痕迹，因为比较喜欢念旧啦~也是喜欢，并不要</summary>
+        
+      
+    
+    
+    
+    <category term="个人博客搭建" scheme="https://tyxiumud.github.io/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="Hexo" scheme="https://tyxiumud.github.io/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>hexo博文写作-文章写作模板与相关配置</title>
+    <link href="https://tyxiumud.github.io/posts/26f19a18323e/"/>
+    <id>https://tyxiumud.github.io/posts/26f19a18323e/</id>
+    <published>2022-05-16T11:27:21.000Z</published>
+    <updated>2022-05-16T11:27:21.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;该文章配合&lt;a href=&quot;https://tyxiumud.github.io/posts/7ddf536be75c/&quot;&gt;hexo博文写作——Typora的使用&lt;/a&gt;进一步完善博文写作的准备部分。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1</summary>
+        
+      
+    
+    
+    
+    <category term="个人博客搭建" scheme="https://tyxiumud.github.io/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="博文写作" scheme="https://tyxiumud.github.io/tags/%E5%8D%9A%E6%96%87%E5%86%99%E4%BD%9C/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>基础知识之二——STA相关的基本定义</title>
+    <link href="https://tyxiumud.github.io/posts/4b760c56b458/"/>
+    <id>https://tyxiumud.github.io/posts/4b760c56b458/</id>
+    <published>2022-05-16T11:20:15.000Z</published>
+    <updated>2022-05-16T11:20:15.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;在前一部分介绍了什么是STA，STA在数字IC设计流程中的位置，优点。该博文继续介绍STA，先通过一个简单的例子来引入，然后介绍一些STA的有关定义。我们的目的是为了建立一个模型，将我们的Verilog</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/categories/DC/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/tags/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    <category term="STA" scheme="https://tyxiumud.github.io/tags/STA/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>基础知识之一——STA基础概述</title>
+    <link href="https://tyxiumud.github.io/posts/d998c5ed40bb/"/>
+    <id>https://tyxiumud.github.io/posts/d998c5ed40bb/</id>
+    <published>2022-05-16T10:15:39.000Z</published>
+    <updated>2022-05-16T10:15:39.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;div class=&quot;note info</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/categories/DC/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/tags/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    <category term="STA" scheme="https://tyxiumud.github.io/tags/STA/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo-Butterfly音乐播放器的添加</title>
+    <link href="https://tyxiumud.github.io/posts/91597d56b19f/"/>
+    <id>https://tyxiumud.github.io/posts/91597d56b19f/</id>
+    <published>2022-05-12T06:43:26.000Z</published>
+    <updated>2022-05-12T06:43:26.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;说明：该配置基于Butterfly主题版本为 4.2.0，基本参考官方教程，不修改pug文件，主题已经集成了相关的设置，该博文对其部分内容进行补充。参考链接在文章末尾给出。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1</summary>
+        
+      
+    
+    
+    
+    <category term="个人博客搭建" scheme="https://tyxiumud.github.io/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="Hexo" scheme="https://tyxiumud.github.io/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>TCL脚本语言的学习（二）</title>
+    <link href="https://tyxiumud.github.io/posts/deed0e8e9628/"/>
+    <id>https://tyxiumud.github.io/posts/deed0e8e9628/</id>
+    <published>2022-05-08T15:15:57.000Z</published>
+    <updated>2022-05-08T15:15:57.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;控制流&quot;&gt;&lt;a href=&quot;#控制流&quot; class=&quot;headerlink&quot; title=&quot;控制流&quot;&gt;&lt;/a&gt;控制流&lt;/h1&gt;&lt;p&gt;介绍控制流命令，对之前系列&lt;a</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="TCL" scheme="https://tyxiumud.github.io/categories/DC/TCL/"/>
+    
+    
+    <category term="TCL" scheme="https://tyxiumud.github.io/tags/TCL/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>TCL脚本语言的学习（一）</title>
+    <link href="https://tyxiumud.github.io/posts/eed5d1af4b43/"/>
+    <id>https://tyxiumud.github.io/posts/eed5d1af4b43/</id>
+    <published>2022-05-08T15:01:16.000Z</published>
+    <updated>2022-05-08T15:01:16.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;本文参考资料为《&lt;code&gt;TCL&lt;/code&gt;语言教程》，感谢作者的分享，这里仅仅作为简单常用语法的入门，若有需要后期对本文进行添加补充。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id=&quot;前言（TCL综述）&quot;&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="TCL" scheme="https://tyxiumud.github.io/categories/DC/TCL/"/>
+    
+    
+    <category term="TCL" scheme="https://tyxiumud.github.io/tags/TCL/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>个人博客搭建与美化</title>
+    <link href="https://tyxiumud.github.io/posts/b0fabd94caa6/"/>
+    <id>https://tyxiumud.github.io/posts/b0fabd94caa6/</id>
+    <published>2022-05-07T08:55:14.000Z</published>
+    <updated>2022-05-07T08:55:14.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;博主并不是很了解前端知识，只是想搭建一个自己的平台，留下自己的一点痕迹，有一个属于自己的网络小小天地。因此对于博客配置也是很简单的配置，博客也相对比较简单，基本上为小白白，因此教程笔记应该是很好复现的。有任何问题欢迎留言评论~&lt;/p&gt;
+&lt;/bloc</summary>
+        
+      
+    
+    
+    
+    <category term="个人博客搭建" scheme="https://tyxiumud.github.io/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="Hexo" scheme="https://tyxiumud.github.io/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>基础知识之三——标准单元库</title>
+    <link href="https://tyxiumud.github.io/posts/bd5d5e54f486/"/>
+    <id>https://tyxiumud.github.io/posts/bd5d5e54f486/</id>
+    <published>2022-05-06T03:44:12.000Z</published>
+    <updated>2022-05-06T03:44:12.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;综述&quot;&gt;&lt;a href=&quot;#综述&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="DC" scheme="https://tyxiumud.github.io/categories/DC/"/>
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/categories/DC/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    
+    <category term="DC学习笔记" scheme="https://tyxiumud.github.io/tags/DC%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    
+    <category term="STA" scheme="https://tyxiumud.github.io/tags/STA/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>hexo博文写作——Typora的使用</title>
+    <link href="https://tyxiumud.github.io/posts/7ddf536be75c/"/>
+    <id>https://tyxiumud.github.io/posts/7ddf536be75c/</id>
+    <published>2022-05-02T03:36:08.000Z</published>
+    <updated>2022-05-02T03:36:08.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;hexo博文写作——Typora的使用&quot;&gt;&lt;a href=&quot;#hexo博文写作——Typora的使用&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="个人博客搭建" scheme="https://tyxiumud.github.io/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="Typora" scheme="https://tyxiumud.github.io/tags/Typora/"/>
+    
+    <category term="博文写作" scheme="https://tyxiumud.github.io/tags/%E5%8D%9A%E6%96%87%E5%86%99%E4%BD%9C/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>用GVIM/VIM写Verilog——VIM配置分享</title>
+    <link href="https://tyxiumud.github.io/posts/d995527356d1/"/>
+    <id>https://tyxiumud.github.io/posts/d995527356d1/</id>
+    <published>2022-04-30T15:47:25.000Z</published>
+    <updated>2022-04-30T15:47:25.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;使用VIM或GVIＭ最基本的配置，不包含任何插件相关的设置，VIM用于写verilog，非常欢迎大家在评论区分享讨论。本文不进行插件的配置，不进行基本使用方式与使用技巧的说明，仅作为基本配置的分享交流&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1</summary>
+        
+      
+    
+    
+    
+    <category term="文本编辑器" scheme="https://tyxiumud.github.io/categories/%E6%96%87%E6%9C%AC%E7%BC%96%E8%BE%91%E5%99%A8/"/>
+    
+    
+    <category term="GVIM" scheme="https://tyxiumud.github.io/tags/GVIM/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>IC设计EDA软件虚拟机环境配置与安装教程</title>
+    <link href="https://tyxiumud.github.io/posts/a65941daccf9/"/>
+    <id>https://tyxiumud.github.io/posts/a65941daccf9/</id>
+    <published>2022-04-28T12:04:59.000Z</published>
+    <updated>2022-04-28T12:04:59.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;IC学习的时候，需要搭建的EDA环境。以数字电路设计为例，需要进行代码编写，验证仿真，综合，形式验证，后端综合等，相关软件，本博文分享一篇EETOP论坛网友ZHZIC分享的安装方式与资源，笔者自行依据教程进行安装，可以运行相关数字设计所需要用的软件</summary>
+        
+      
+    
+    
+    
+    <category term="数字IC设计" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/"/>
+    
+    <category term="EDA环境搭建" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/EDA%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="数字IC环境配置" scheme="https://tyxiumud.github.io/tags/%E6%95%B0%E5%AD%97IC%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>RedHat Linux 7安装CentOS 7 yum源</title>
+    <link href="https://tyxiumud.github.io/posts/46f984b01519/"/>
+    <id>https://tyxiumud.github.io/posts/46f984b01519/</id>
+    <published>2022-04-28T10:26:34.000Z</published>
+    <updated>2022-04-28T10:26:34.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;问题描述&quot;&gt;&lt;a href=&quot;#问题描述&quot; class=&quot;headerlink&quot; title=&quot;问题描述&quot;&gt;&lt;/a&gt;问题描述&lt;/h1&gt;&lt;p&gt;使用yum进行安装软件的时候报错&lt;/p&gt;
+&lt;figure class=&quot;highlight</summary>
+        
+      
+    
+    
+    
+    <category term="数字IC设计" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/"/>
+    
+    <category term="EDA环境搭建" scheme="https://tyxiumud.github.io/categories/%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1/EDA%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"/>
+    
+    
+    <category term="数字IC环境配置" scheme="https://tyxiumud.github.io/tags/%E6%95%B0%E5%AD%97IC%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/"/>
+    
+  </entry>
+  
+</feed>
